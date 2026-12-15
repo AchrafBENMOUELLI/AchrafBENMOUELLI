@@ -4,7 +4,6 @@
   <a href="https://www.linkedin.com/in/achraf-ben-mouelli-121891251">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=AchrafBENMOUELLI&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
 </p>
 
 <!-- Terminal-style intro -->
@@ -14,7 +13,7 @@
 
 ---
 
-## 🚧 Currently building
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="35"/> Currently building
 
 **[TripNest](https://github.com/AchrafBENMOUELLI/Tripnest)**: a travel platform to book stays and local experiences, plan trips and host listings. It supports multiple countries and currencies and uses local AI for smart search and review summaries.
 
@@ -35,9 +34,28 @@
 
 ## 🛠️ Tech stack
 
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="30"/> Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,php,nextjs,react,angular,tailwind&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=nestjs,spring,laravel,nodejs,postgres,mysql,prisma&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,php&theme=dark" />
+</p>
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="30"/> Front end</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,angular,tailwind,html,css&theme=dark" />
+</p>
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="30"/> Back end</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nestjs,spring,laravel,nodejs&theme=dark" />
+</p>
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Milky%20Way.png" width="30"/> Databases</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark" />
+</p>
+
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Spouting%20Whale.png" width="30"/> DevOps & tools</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,git,linux&theme=dark" />
 </p>
 
